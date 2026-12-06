@@ -1,0 +1,35 @@
+=== #1 ===
+  File "C:\Users\Dell\AppData\Local\Temp\py-run-ev26dx2n\main.py", line 2
+    if len(set(A))=len(set(B)):
+       ^^^^^^^^^^^
+SyntaxError: cannot assign to function call here. Maybe you meant '==' instead of '='?
+=== #2 ===
+  File "C:\Users\Dell\AppData\Local\Temp\py-run-7jmmrc_y\main.py", line 2
+    if len(set(A))=len(set(B)):
+       ^^^^^^^^^^^
+SyntaxError: cannot assign to function call here. Maybe you meant '==' instead of '='?
+=== #3 ===
+  File "C:\Users\Dell\AppData\Local\Temp\py-run-pme4xffv\main.py", line 2
+    if len(set(A))=len(set(B)):
+       ^^^^^^^^^^^
+SyntaxError: cannot assign to function call here. Maybe you meant '==' instead of '='?
+=== #4 ===
+  File "C:\Users\Dell\AppData\Local\Temp\py-run-o7echiva\main.py", line 2
+    if len(set(A))=len(set(B)):
+       ^^^^^^^^^^^
+SyntaxError: cannot assign to function call here. Maybe you meant '==' instead of '='?
+=== #5 ===
+  File "C:\Users\Dell\AppData\Local\Temp\py-run-r_i3onhu\main.py", line 2
+    if len(set(A))=len(set(B)):
+       ^^^^^^^^^^^
+SyntaxError: cannot assign to function call here. Maybe you meant '==' instead of '='?
+=== #6 ===
+  File "C:\Users\Dell\AppData\Local\Temp\py-run-z7tj_ix5\main.py", line 2
+    if len(set(A))=len(set(B)):
+       ^^^^^^^^^^^
+SyntaxError: cannot assign to function call here. Maybe you meant '==' instead of '='?
+=== #7 ===
+  File "C:\Users\Dell\AppData\Local\Temp\py-run-t5x24uv1\main.py", line 2
+    if len(set(A))=len(set(B)):
+       ^^^^^^^^^^^
+SyntaxError: cannot assign to function call here. Maybe you meant '==' instead of '='?

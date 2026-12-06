@@ -1,0 +1,45 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\Dell\AppData\Local\Temp\py-run-yom9ghk8\main.py", line 6, in <module>
+    x, y = swap(x, y)
+           ^^^^^^^^^^
+  File "C:\Users\Dell\AppData\Local\Temp\py-run-yom9ghk8\main.py", line 2, in swap
+    x,y=y,x
+        ^
+UnboundLocalError: cannot access local variable 'y' where it is not associated with a value
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\Dell\AppData\Local\Temp\py-run-n6c1_8e6\main.py", line 6, in <module>
+    x, y = swap(x, y)
+           ^^^^^^^^^^
+  File "C:\Users\Dell\AppData\Local\Temp\py-run-n6c1_8e6\main.py", line 2, in swap
+    x,y=y,x
+        ^
+UnboundLocalError: cannot access local variable 'y' where it is not associated with a value
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\Dell\AppData\Local\Temp\py-run-e8lhy10m\main.py", line 6, in <module>
+    x, y = swap(x, y)
+           ^^^^^^^^^^
+  File "C:\Users\Dell\AppData\Local\Temp\py-run-e8lhy10m\main.py", line 2, in swap
+    x,y=y,x
+        ^
+UnboundLocalError: cannot access local variable 'y' where it is not associated with a value
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\Dell\AppData\Local\Temp\py-run-drnpffnr\main.py", line 6, in <module>
+    x, y = swap(x, y)
+           ^^^^^^^^^^
+  File "C:\Users\Dell\AppData\Local\Temp\py-run-drnpffnr\main.py", line 2, in swap
+    x,y=y,x
+        ^
+UnboundLocalError: cannot access local variable 'y' where it is not associated with a value
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\Dell\AppData\Local\Temp\py-run-bm0g0shv\main.py", line 6, in <module>
+    x, y = swap(x, y)
+           ^^^^^^^^^^
+  File "C:\Users\Dell\AppData\Local\Temp\py-run-bm0g0shv\main.py", line 2, in swap
+    x,y=y,x
+        ^
+UnboundLocalError: cannot access local variable 'y' where it is not associated with a value

@@ -1,0 +1,30 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\Dell\AppData\Local\Temp\py-run-io586p2y\main.py", line 44, in <module>
+    print(f"{diem}")
+             ^^^^
+NameError: name 'diem' is not defined
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\Dell\AppData\Local\Temp\py-run-_s8obkus\main.py", line 44, in <module>
+    print(f"{diem}")
+             ^^^^
+NameError: name 'diem' is not defined
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\Dell\AppData\Local\Temp\py-run-fzl1pije\main.py", line 44, in <module>
+    print(f"{diem}")
+             ^^^^
+NameError: name 'diem' is not defined
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\Dell\AppData\Local\Temp\py-run-o4phk77c\main.py", line 44, in <module>
+    print(f"{diem}")
+             ^^^^
+NameError: name 'diem' is not defined
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\Dell\AppData\Local\Temp\py-run-7d8mzno6\main.py", line 44, in <module>
+    print(f"{diem}")
+             ^^^^
+NameError: name 'diem' is not defined

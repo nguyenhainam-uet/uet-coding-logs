@@ -1,0 +1,25 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\Dell\AppData\Local\Temp\py-run-ktbsl_2k\main.py", line 47, in <module>
+    total_score+=word_score
+TypeError: unsupported operand type(s) for +=: 'int' and 'function'
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\Dell\AppData\Local\Temp\py-run-rwlc1l70\main.py", line 47, in <module>
+    total_score+=word_score
+TypeError: unsupported operand type(s) for +=: 'int' and 'function'
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\Dell\AppData\Local\Temp\py-run-2pyrz886\main.py", line 47, in <module>
+    total_score+=word_score
+TypeError: unsupported operand type(s) for +=: 'int' and 'function'
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\Dell\AppData\Local\Temp\py-run-h4yimqgf\main.py", line 47, in <module>
+    total_score+=word_score
+TypeError: unsupported operand type(s) for +=: 'int' and 'function'
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\Dell\AppData\Local\Temp\py-run-nrazi_fp\main.py", line 47, in <module>
+    total_score+=word_score
+TypeError: unsupported operand type(s) for +=: 'int' and 'function'
