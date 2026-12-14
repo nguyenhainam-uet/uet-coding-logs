@@ -1,0 +1,48 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\Dell\AppData\Local\Temp\py-run-5hb6c3ho\main.py", line 11, in <module>
+    print(process_scores(data))
+          ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Dell\AppData\Local\Temp\py-run-5hb6c3ho\main.py", line 4, in process_scores
+    total_score=sum(score for name, name in data)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Dell\AppData\Local\Temp\py-run-5hb6c3ho\main.py", line 4, in <genexpr>
+    total_score=sum(score for name, name in data)
+                    ^^^^^
+NameError: name 'score' is not defined
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\Dell\AppData\Local\Temp\py-run-2lrpc10y\main.py", line 11, in <module>
+    print(process_scores(data))
+          ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Dell\AppData\Local\Temp\py-run-2lrpc10y\main.py", line 4, in process_scores
+    total_score=sum(score for name, name in data)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Dell\AppData\Local\Temp\py-run-2lrpc10y\main.py", line 4, in <genexpr>
+    total_score=sum(score for name, name in data)
+                    ^^^^^
+NameError: name 'score' is not defined
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\Dell\AppData\Local\Temp\py-run-n1guhex9\main.py", line 11, in <module>
+    print(process_scores(data))
+          ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Dell\AppData\Local\Temp\py-run-n1guhex9\main.py", line 4, in process_scores
+    total_score=sum(score for name, name in data)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Dell\AppData\Local\Temp\py-run-n1guhex9\main.py", line 4, in <genexpr>
+    total_score=sum(score for name, name in data)
+                    ^^^^^
+NameError: name 'score' is not defined
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\Dell\AppData\Local\Temp\py-run-iphaw4u2\main.py", line 11, in <module>
+    print(process_scores(data))
+          ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Dell\AppData\Local\Temp\py-run-iphaw4u2\main.py", line 4, in process_scores
+    total_score=sum(score for name, name in data)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Dell\AppData\Local\Temp\py-run-iphaw4u2\main.py", line 4, in <genexpr>
+    total_score=sum(score for name, name in data)
+                    ^^^^^
+NameError: name 'score' is not defined

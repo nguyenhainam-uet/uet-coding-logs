@@ -1,0 +1,30 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\Dell\AppData\Local\Temp\py-run-8gogz6m0\main.py", line 5, in <module>
+    if n>0:
+       ^^^
+TypeError: '>' not supported between instances of 'list' and 'int'
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\Dell\AppData\Local\Temp\py-run-jm9qzl9l\main.py", line 5, in <module>
+    if n>0:
+       ^^^
+TypeError: '>' not supported between instances of 'list' and 'int'
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\Dell\AppData\Local\Temp\py-run-s824cbw3\main.py", line 5, in <module>
+    if n>0:
+       ^^^
+TypeError: '>' not supported between instances of 'list' and 'int'
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\Dell\AppData\Local\Temp\py-run-k7x3b9un\main.py", line 5, in <module>
+    if n>0:
+       ^^^
+TypeError: '>' not supported between instances of 'list' and 'int'
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\Dell\AppData\Local\Temp\py-run-3f5jxy2n\main.py", line 5, in <module>
+    if n>0:
+       ^^^
+TypeError: '>' not supported between instances of 'list' and 'int'

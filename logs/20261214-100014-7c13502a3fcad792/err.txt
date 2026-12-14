@@ -1,0 +1,25 @@
+=== #1 ===
+  File "C:\Users\Dell\AppData\Local\Temp\py-run-tr2x8kyq\main.py", line 11
+    for key in sorted(R.keys())
+                               ^
+SyntaxError: expected ':'
+=== #2 ===
+  File "C:\Users\Dell\AppData\Local\Temp\py-run-a3owhcde\main.py", line 11
+    for key in sorted(R.keys())
+                               ^
+SyntaxError: expected ':'
+=== #3 ===
+  File "C:\Users\Dell\AppData\Local\Temp\py-run-ezt39zwm\main.py", line 11
+    for key in sorted(R.keys())
+                               ^
+SyntaxError: expected ':'
+=== #4 ===
+  File "C:\Users\Dell\AppData\Local\Temp\py-run-yxozp3zv\main.py", line 11
+    for key in sorted(R.keys())
+                               ^
+SyntaxError: expected ':'
+=== #5 ===
+  File "C:\Users\Dell\AppData\Local\Temp\py-run-q5rsq6gf\main.py", line 11
+    for key in sorted(R.keys())
+                               ^
+SyntaxError: expected ':'

@@ -79,3 +79,30 @@ True
 === #27 ===
 False
 False
+=== #28 ===
+True
+True
+=== #29 ===
+False
+True
+=== #30 ===
+True
+False
+=== #31 ===
+True
+True
+=== #32 ===
+False
+False
+=== #33 ===
+False
+True
+=== #34 ===
+True
+False
+=== #35 ===
+False
+True
+=== #36 ===
+False
+False

@@ -1,0 +1,25 @@
+=== #1 ===
+  File "C:\Users\Dell\AppData\Local\Temp\py-run-abq6_5f3\main.py", line 3
+    if a=b=c:
+        ^
+SyntaxError: invalid syntax
+=== #2 ===
+  File "C:\Users\Dell\AppData\Local\Temp\py-run-h7f6s4iy\main.py", line 3
+    if a=b=c:
+        ^
+SyntaxError: invalid syntax
+=== #3 ===
+  File "C:\Users\Dell\AppData\Local\Temp\py-run-s3db_251\main.py", line 3
+    if a=b=c:
+        ^
+SyntaxError: invalid syntax
+=== #4 ===
+  File "C:\Users\Dell\AppData\Local\Temp\py-run-9_alxk01\main.py", line 3
+    if a=b=c:
+        ^
+SyntaxError: invalid syntax
+=== #5 ===
+  File "C:\Users\Dell\AppData\Local\Temp\py-run-sy8yzmb6\main.py", line 3
+    if a=b=c:
+        ^
+SyntaxError: invalid syntax

@@ -1,0 +1,30 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\Dell\AppData\Local\Temp\py-run-eyqqcit1\main.py", line 4, in <module>
+    print(reverse(n))
+          ^^^^^^^
+NameError: name 'reverse' is not defined. Did you mean: 'reversed'?
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\Dell\AppData\Local\Temp\py-run-1qd7d4x8\main.py", line 3, in <module>
+    print(n[1])
+          ~^^^
+IndexError: tuple index out of range
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\Dell\AppData\Local\Temp\py-run-mrnuk1ap\main.py", line 4, in <module>
+    print(reverse(n))
+          ^^^^^^^
+NameError: name 'reverse' is not defined. Did you mean: 'reversed'?
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\Dell\AppData\Local\Temp\py-run-_1c0qk00\main.py", line 4, in <module>
+    print(reverse(n))
+          ^^^^^^^
+NameError: name 'reverse' is not defined. Did you mean: 'reversed'?
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\Dell\AppData\Local\Temp\py-run-xz8czj3o\main.py", line 1, in <module>
+    n=tuple(map(int,input().split()))
+      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: invalid literal for int() with base 10: 'a'

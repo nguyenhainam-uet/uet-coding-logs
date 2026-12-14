@@ -1,0 +1,12 @@
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\Dell\AppData\Local\Temp\py-run-9q1vrn3a\main.py", line 3, in <module>
+    print(n[1])
+          ~^^^
+IndexError: tuple index out of range
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\Dell\AppData\Local\Temp\py-run-cw0u6exv\main.py", line 1, in <module>
+    n=tuple(map(int,input().split()))
+      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: invalid literal for int() with base 10: 'a'

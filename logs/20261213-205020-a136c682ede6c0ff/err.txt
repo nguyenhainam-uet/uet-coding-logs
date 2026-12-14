@@ -1,0 +1,25 @@
+=== #1 ===
+  File "C:\Users\Dell\AppData\Local\Temp\py-run-wq9dh5qa\main.py", line 6
+    above_avg_students=sorted([str(f''{name}'') for name, score in data if score>=avg_score])
+                                   ^^^^^^^^^
+SyntaxError: invalid syntax. Perhaps you forgot a comma?
+=== #2 ===
+  File "C:\Users\Dell\AppData\Local\Temp\py-run-ftvn_j9w\main.py", line 6
+    above_avg_students=sorted([str(f''{name}'') for name, score in data if score>=avg_score])
+                                   ^^^^^^^^^
+SyntaxError: invalid syntax. Perhaps you forgot a comma?
+=== #3 ===
+  File "C:\Users\Dell\AppData\Local\Temp\py-run-ndnbo8gx\main.py", line 6
+    above_avg_students=sorted([str(f''{name}'') for name, score in data if score>=avg_score])
+                                   ^^^^^^^^^
+SyntaxError: invalid syntax. Perhaps you forgot a comma?
+=== #4 ===
+  File "C:\Users\Dell\AppData\Local\Temp\py-run-5sbn0eh4\main.py", line 6
+    above_avg_students=sorted([str(f''{name}'') for name, score in data if score>=avg_score])
+                                   ^^^^^^^^^
+SyntaxError: invalid syntax. Perhaps you forgot a comma?
+=== #5 ===
+  File "C:\Users\Dell\AppData\Local\Temp\py-run-wxkzlpzh\main.py", line 6
+    above_avg_students=sorted([str(f''{name}'') for name, score in data if score>=avg_score])
+                                   ^^^^^^^^^
+SyntaxError: invalid syntax. Perhaps you forgot a comma?

@@ -1,0 +1,25 @@
+=== #1 ===
+  File "C:\Users\Dell\AppData\Local\Temp\py-run-urm_g35t\main.py", line 7
+    elif n=0:
+         ^^^
+SyntaxError: invalid syntax. Maybe you meant '==' or ':=' instead of '='?
+=== #2 ===
+  File "C:\Users\Dell\AppData\Local\Temp\py-run-bqk1tpqk\main.py", line 7
+    elif n=0:
+         ^^^
+SyntaxError: invalid syntax. Maybe you meant '==' or ':=' instead of '='?
+=== #3 ===
+  File "C:\Users\Dell\AppData\Local\Temp\py-run-xoxj6k2x\main.py", line 7
+    elif n=0:
+         ^^^
+SyntaxError: invalid syntax. Maybe you meant '==' or ':=' instead of '='?
+=== #4 ===
+  File "C:\Users\Dell\AppData\Local\Temp\py-run-aaskucxb\main.py", line 7
+    elif n=0:
+         ^^^
+SyntaxError: invalid syntax. Maybe you meant '==' or ':=' instead of '='?
+=== #5 ===
+  File "C:\Users\Dell\AppData\Local\Temp\py-run-2_82hpf0\main.py", line 7
+    elif n=0:
+         ^^^
+SyntaxError: invalid syntax. Maybe you meant '==' or ':=' instead of '='?

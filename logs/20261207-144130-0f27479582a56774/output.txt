@@ -1,0 +1,12 @@
+=== #1 ===
+5
+8
+<reversed object at 0x00000178C5A9AA10>
+=== #3 ===
+10
+20
+<reversed object at 0x000002461A17AA10>
+=== #4 ===
+3
+6
+<reversed object at 0x000001C19A3AAA10>

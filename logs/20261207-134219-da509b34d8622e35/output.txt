@@ -1,0 +1,28 @@
+=== #1 ===
+color 12
+ratatat 14
+rat 10
+told 1
+bee 3
+cartload 15
+Total: 55
+=== #2 ===
+Card 8
+CORAL 12
+Tractor 14
+Total: 34
+=== #3 ===
+aaaa 8
+abcdefg 14
+abcdefgh 15
+abc 10
+bbbb 1
+Total: 48
+=== #4 ===
+aaabbbc 14
+badge 12
+cafe 8
+Total: 34
+=== #5 ===
+TORR 8
+Total: 8

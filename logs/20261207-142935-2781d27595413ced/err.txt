@@ -1,0 +1,30 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\Dell\AppData\Local\Temp\py-run-4r5k_g_n\main.py", line 3, in <module>
+    for n in items:
+             ^^^^^
+NameError: name 'items' is not defined. Did you mean: 'iter'?
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\Dell\AppData\Local\Temp\py-run-pi0_gpyz\main.py", line 3, in <module>
+    for n in items:
+             ^^^^^
+NameError: name 'items' is not defined. Did you mean: 'iter'?
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\Dell\AppData\Local\Temp\py-run-ibb66691\main.py", line 3, in <module>
+    for n in items:
+             ^^^^^
+NameError: name 'items' is not defined. Did you mean: 'iter'?
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\Dell\AppData\Local\Temp\py-run-kbmbqbwp\main.py", line 3, in <module>
+    for n in items:
+             ^^^^^
+NameError: name 'items' is not defined. Did you mean: 'iter'?
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\Dell\AppData\Local\Temp\py-run-2i7bnl_z\main.py", line 3, in <module>
+    for n in items:
+             ^^^^^
+NameError: name 'items' is not defined. Did you mean: 'iter'?

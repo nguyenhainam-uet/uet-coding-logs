@@ -1,0 +1,10 @@
+=== #1 ===
+Tam giac deu
+=== #2 ===
+Tam giac can
+=== #3 ===
+Tam giac can
+=== #4 ===
+Tam giac thuong
+=== #5 ===
+Khong phai tam giac

@@ -79,3 +79,30 @@ ple
 === #27 ===
 banana
 xa
+=== #28 ===
+banana
+ban
+=== #29 ===
+apple
+apl
+=== #30 ===
+ratatat
+rate
+=== #31 ===
+Banana
+BAN
+=== #32 ===
+hello
+xyz
+=== #33 ===
+letter
+tel
+=== #34 ===
+a
+abc
+=== #35 ===
+apple
+ple
+=== #36 ===
+banana
+xa

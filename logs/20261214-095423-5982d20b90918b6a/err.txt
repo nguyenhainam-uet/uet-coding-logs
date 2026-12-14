@@ -1,0 +1,12 @@
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\Dell\AppData\Local\Temp\py-run-am25blwh\main.py", line 10, in <module>
+    for name, score in total_scores:
+        ^^^^^^^^^^^
+ValueError: not enough values to unpack (expected 2, got 1)
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\Dell\AppData\Local\Temp\py-run-vvo4f8y2\main.py", line 10, in <module>
+    for name, score in total_scores:
+        ^^^^^^^^^^^
+ValueError: not enough values to unpack (expected 2, got 1)

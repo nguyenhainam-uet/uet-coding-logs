@@ -1,0 +1,25 @@
+=== #1 ===
+  File "C:\Users\Dell\AppData\Local\Temp\py-run-zr82bno2\main.py", line 6
+    above_avg_students=sorted([str(f'{name}'') for name, score in data if score>=avg_score])
+                                            ^
+SyntaxError: unterminated string literal (detected at line 6)
+=== #2 ===
+  File "C:\Users\Dell\AppData\Local\Temp\py-run-qmv1zesa\main.py", line 6
+    above_avg_students=sorted([str(f'{name}'') for name, score in data if score>=avg_score])
+                                            ^
+SyntaxError: unterminated string literal (detected at line 6)
+=== #3 ===
+  File "C:\Users\Dell\AppData\Local\Temp\py-run-rhzopya5\main.py", line 6
+    above_avg_students=sorted([str(f'{name}'') for name, score in data if score>=avg_score])
+                                            ^
+SyntaxError: unterminated string literal (detected at line 6)
+=== #4 ===
+  File "C:\Users\Dell\AppData\Local\Temp\py-run-kiwb6zzu\main.py", line 6
+    above_avg_students=sorted([str(f'{name}'') for name, score in data if score>=avg_score])
+                                            ^
+SyntaxError: unterminated string literal (detected at line 6)
+=== #5 ===
+  File "C:\Users\Dell\AppData\Local\Temp\py-run-wqujy1t0\main.py", line 6
+    above_avg_students=sorted([str(f'{name}'') for name, score in data if score>=avg_score])
+                                            ^
+SyntaxError: unterminated string literal (detected at line 6)

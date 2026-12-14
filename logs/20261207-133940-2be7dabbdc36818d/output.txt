@@ -1,0 +1,28 @@
+=== #1 ===
+ACDLORT 14
+ACDLORT 14
+ACDLORT 14
+ACDLORT 14
+ACDLORT 14
+ACDLORT 14
+Total: 84
+=== #2 ===
+acdlort 14
+acdlort 14
+acdlort 14
+Total: 42
+=== #3 ===
+ABCDEFG 14
+ABCDEFG 14
+ABCDEFG 14
+ABCDEFG 14
+ABCDEFG 14
+Total: 70
+=== #4 ===
+ABCDEFG 14
+ABCDEFG 14
+ABCDEFG 14
+Total: 42
+=== #5 ===
+ACDLORT 14
+Total: 14

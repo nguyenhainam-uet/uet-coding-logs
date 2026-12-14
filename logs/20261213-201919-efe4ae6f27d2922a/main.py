@@ -1,0 +1,12 @@
+a,b=map(int(input()))
+n=int(input())
+tong=0
+dem=0
+for i in range(a,b+1):
+  if n%i==0:
+    dem+=1
+    if dem==2:
+      tong+=n
+  else:
+    return 0
+print(tong)

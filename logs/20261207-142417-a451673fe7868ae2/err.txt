@@ -1,0 +1,25 @@
+=== #1 ===
+  File "C:\Users\Dell\AppData\Local\Temp\py-run-w2d81_f5\main.py", line 5
+    result=[::k]
+            ^
+SyntaxError: invalid syntax
+=== #2 ===
+  File "C:\Users\Dell\AppData\Local\Temp\py-run-74aontdu\main.py", line 5
+    result=[::k]
+            ^
+SyntaxError: invalid syntax
+=== #3 ===
+  File "C:\Users\Dell\AppData\Local\Temp\py-run-hx7rr0ih\main.py", line 5
+    result=[::k]
+            ^
+SyntaxError: invalid syntax
+=== #4 ===
+  File "C:\Users\Dell\AppData\Local\Temp\py-run-r912m051\main.py", line 5
+    result=[::k]
+            ^
+SyntaxError: invalid syntax
+=== #5 ===
+  File "C:\Users\Dell\AppData\Local\Temp\py-run-t_nqr2uy\main.py", line 5
+    result=[::k]
+            ^
+SyntaxError: invalid syntax

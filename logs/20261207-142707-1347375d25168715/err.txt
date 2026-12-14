@@ -1,0 +1,30 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\Dell\AppData\Local\Temp\py-run-6q7gugzd\main.py", line 4, in <module>
+    k=k%len(t)
+            ^
+NameError: name 't' is not defined
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\Dell\AppData\Local\Temp\py-run-g00ylyty\main.py", line 4, in <module>
+    k=k%len(t)
+            ^
+NameError: name 't' is not defined
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\Dell\AppData\Local\Temp\py-run-148haxy4\main.py", line 4, in <module>
+    k=k%len(t)
+            ^
+NameError: name 't' is not defined
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\Dell\AppData\Local\Temp\py-run-3qquq6x9\main.py", line 4, in <module>
+    k=k%len(t)
+            ^
+NameError: name 't' is not defined
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\Dell\AppData\Local\Temp\py-run-9eophnt0\main.py", line 4, in <module>
+    k=k%len(t)
+            ^
+NameError: name 't' is not defined

@@ -1,0 +1,25 @@
+=== #1 ===
+  File "C:\Users\Dell\AppData\Local\Temp\py-run-j8di_dhh\main.py", line 20
+    if not in uses_only(word, available):
+           ^^
+SyntaxError: invalid syntax
+=== #2 ===
+  File "C:\Users\Dell\AppData\Local\Temp\py-run-0iyyimws\main.py", line 20
+    if not in uses_only(word, available):
+           ^^
+SyntaxError: invalid syntax
+=== #3 ===
+  File "C:\Users\Dell\AppData\Local\Temp\py-run-y97l1hxd\main.py", line 20
+    if not in uses_only(word, available):
+           ^^
+SyntaxError: invalid syntax
+=== #4 ===
+  File "C:\Users\Dell\AppData\Local\Temp\py-run-6r4bjjxa\main.py", line 20
+    if not in uses_only(word, available):
+           ^^
+SyntaxError: invalid syntax
+=== #5 ===
+  File "C:\Users\Dell\AppData\Local\Temp\py-run-v_skdmay\main.py", line 20
+    if not in uses_only(word, available):
+           ^^
+SyntaxError: invalid syntax

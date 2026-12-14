@@ -1,0 +1,25 @@
+=== #1 ===
+  File "C:\Users\Dell\AppData\Local\Temp\py-run-bg5uzord\main.py", line 4
+    new_d={key:value for key,value in d.items( if value>k)}
+                                               ^^
+SyntaxError: invalid syntax
+=== #2 ===
+  File "C:\Users\Dell\AppData\Local\Temp\py-run-iisbesfu\main.py", line 4
+    new_d={key:value for key,value in d.items( if value>k)}
+                                               ^^
+SyntaxError: invalid syntax
+=== #3 ===
+  File "C:\Users\Dell\AppData\Local\Temp\py-run-kt_h1b03\main.py", line 4
+    new_d={key:value for key,value in d.items( if value>k)}
+                                               ^^
+SyntaxError: invalid syntax
+=== #4 ===
+  File "C:\Users\Dell\AppData\Local\Temp\py-run-b2diqe91\main.py", line 4
+    new_d={key:value for key,value in d.items( if value>k)}
+                                               ^^
+SyntaxError: invalid syntax
+=== #5 ===
+  File "C:\Users\Dell\AppData\Local\Temp\py-run-kvas5hn8\main.py", line 4
+    new_d={key:value for key,value in d.items( if value>k)}
+                                               ^^
+SyntaxError: invalid syntax

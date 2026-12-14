@@ -1,0 +1,25 @@
+=== #1 ===
+  File "C:\Users\Dell\AppData\Local\Temp\py-run-2zj_o0fa\main.py", line 3
+    for course, score in records:
+                                 ^
+IndentationError: unindent does not match any outer indentation level
+=== #2 ===
+  File "C:\Users\Dell\AppData\Local\Temp\py-run-rg1r0w2b\main.py", line 3
+    for course, score in records:
+                                 ^
+IndentationError: unindent does not match any outer indentation level
+=== #3 ===
+  File "C:\Users\Dell\AppData\Local\Temp\py-run-mb2lg6sy\main.py", line 3
+    for course, score in records:
+                                 ^
+IndentationError: unindent does not match any outer indentation level
+=== #4 ===
+  File "C:\Users\Dell\AppData\Local\Temp\py-run-tppt_la9\main.py", line 3
+    for course, score in records:
+                                 ^
+IndentationError: unindent does not match any outer indentation level
+=== #5 ===
+  File "C:\Users\Dell\AppData\Local\Temp\py-run-d3b4mtuv\main.py", line 3
+    for course, score in records:
+                                 ^
+IndentationError: unindent does not match any outer indentation level

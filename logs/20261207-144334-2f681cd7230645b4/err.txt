@@ -1,0 +1,25 @@
+=== #1 ===
+  File "C:\Users\Dell\AppData\Local\Temp\py-run-o7iu4pnu\main.py", line 2
+    print(n[0] n[-1] n[::-1])
+          ^^^^^^^^^^
+SyntaxError: invalid syntax. Perhaps you forgot a comma?
+=== #2 ===
+  File "C:\Users\Dell\AppData\Local\Temp\py-run-jmwj12tx\main.py", line 2
+    print(n[0] n[-1] n[::-1])
+          ^^^^^^^^^^
+SyntaxError: invalid syntax. Perhaps you forgot a comma?
+=== #3 ===
+  File "C:\Users\Dell\AppData\Local\Temp\py-run-q6060xor\main.py", line 2
+    print(n[0] n[-1] n[::-1])
+          ^^^^^^^^^^
+SyntaxError: invalid syntax. Perhaps you forgot a comma?
+=== #4 ===
+  File "C:\Users\Dell\AppData\Local\Temp\py-run-m311stup\main.py", line 2
+    print(n[0] n[-1] n[::-1])
+          ^^^^^^^^^^
+SyntaxError: invalid syntax. Perhaps you forgot a comma?
+=== #5 ===
+  File "C:\Users\Dell\AppData\Local\Temp\py-run-0e4ynch2\main.py", line 2
+    print(n[0] n[-1] n[::-1])
+          ^^^^^^^^^^
+SyntaxError: invalid syntax. Perhaps you forgot a comma?

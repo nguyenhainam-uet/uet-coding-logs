@@ -1,0 +1,25 @@
+=== #1 ===
+  File "C:\Users\Dell\AppData\Local\Temp\py-run-e23j2doc\main.py", line 27
+    if not in check_word(word, available, required):
+           ^^
+SyntaxError: invalid syntax
+=== #2 ===
+  File "C:\Users\Dell\AppData\Local\Temp\py-run-sdzsy7nf\main.py", line 27
+    if not in check_word(word, available, required):
+           ^^
+SyntaxError: invalid syntax
+=== #3 ===
+  File "C:\Users\Dell\AppData\Local\Temp\py-run-c8cad0g3\main.py", line 27
+    if not in check_word(word, available, required):
+           ^^
+SyntaxError: invalid syntax
+=== #4 ===
+  File "C:\Users\Dell\AppData\Local\Temp\py-run-1tpw20cl\main.py", line 27
+    if not in check_word(word, available, required):
+           ^^
+SyntaxError: invalid syntax
+=== #5 ===
+  File "C:\Users\Dell\AppData\Local\Temp\py-run-xveo_uod\main.py", line 27
+    if not in check_word(word, available, required):
+           ^^
+SyntaxError: invalid syntax

@@ -1,0 +1,30 @@
+=== #1 ===
+Tam giac deu
+=== #2 ===
+Tam giac can
+=== #3 ===
+Tam giac can
+=== #4 ===
+Khong phai tam giac
+=== #5 ===
+Khong phai tam giac
+=== #6 ===
+Tam giac deu
+=== #7 ===
+Tam giac can
+=== #8 ===
+Tam giac can
+=== #9 ===
+Khong phai tam giac
+=== #10 ===
+Khong phai tam giac
+=== #11 ===
+Tam giac deu
+=== #12 ===
+Tam giac can
+=== #13 ===
+Tam giac can
+=== #14 ===
+Khong phai tam giac
+=== #15 ===
+Khong phai tam giac

@@ -1,0 +1,30 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\Dell\AppData\Local\Temp\py-run-ra71o87h\main.py", line 4, in <module>
+    dem[i]=dem.get(x,0)+1
+                   ^
+NameError: name 'x' is not defined
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\Dell\AppData\Local\Temp\py-run-1zg0b_ss\main.py", line 4, in <module>
+    dem[i]=dem.get(x,0)+1
+                   ^
+NameError: name 'x' is not defined
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\Dell\AppData\Local\Temp\py-run-dw7izycs\main.py", line 4, in <module>
+    dem[i]=dem.get(x,0)+1
+                   ^
+NameError: name 'x' is not defined
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\Dell\AppData\Local\Temp\py-run-23bbp7ge\main.py", line 4, in <module>
+    dem[i]=dem.get(x,0)+1
+                   ^
+NameError: name 'x' is not defined
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\Dell\AppData\Local\Temp\py-run-7kc544oe\main.py", line 4, in <module>
+    dem[i]=dem.get(x,0)+1
+                   ^
+NameError: name 'x' is not defined

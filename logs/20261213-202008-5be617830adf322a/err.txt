@@ -1,0 +1,36 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\Dell\AppData\Local\Temp\py-run-hhnmghjn\main.py", line 2, in <module>
+    n=int(input())
+          ^^^^^^^
+EOFError: EOF when reading a line
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\Dell\AppData\Local\Temp\py-run-kbgkai_x\main.py", line 2, in <module>
+    n=int(input())
+          ^^^^^^^
+EOFError: EOF when reading a line
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\Dell\AppData\Local\Temp\py-run-_b7z3u3g\main.py", line 2, in <module>
+    n=int(input())
+          ^^^^^^^
+EOFError: EOF when reading a line
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\Dell\AppData\Local\Temp\py-run-rdx3katy\main.py", line 2, in <module>
+    n=int(input())
+          ^^^^^^^
+EOFError: EOF when reading a line
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\Dell\AppData\Local\Temp\py-run-7zlus_d9\main.py", line 2, in <module>
+    n=int(input())
+          ^^^^^^^
+EOFError: EOF when reading a line
+=== #6 ===
+Traceback (most recent call last):
+  File "C:\Users\Dell\AppData\Local\Temp\py-run-b16qwvc0\main.py", line 2, in <module>
+    n=int(input())
+          ^^^^^^^
+EOFError: EOF when reading a line

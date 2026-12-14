@@ -1,0 +1,20 @@
+=== #1 ===
+  File "C:\Users\Dell\AppData\Local\Temp\py-run-qi0x_zf1\main.py", line 11
+    'age':age
+    ^^^^^
+SyntaxError: invalid syntax
+=== #2 ===
+  File "C:\Users\Dell\AppData\Local\Temp\py-run-acz7rt5y\main.py", line 11
+    'age':age
+    ^^^^^
+SyntaxError: invalid syntax
+=== #3 ===
+  File "C:\Users\Dell\AppData\Local\Temp\py-run-ftmx7cg6\main.py", line 11
+    'age':age
+    ^^^^^
+SyntaxError: invalid syntax
+=== #4 ===
+  File "C:\Users\Dell\AppData\Local\Temp\py-run-1o0imd6o\main.py", line 11
+    'age':age
+    ^^^^^
+SyntaxError: invalid syntax
