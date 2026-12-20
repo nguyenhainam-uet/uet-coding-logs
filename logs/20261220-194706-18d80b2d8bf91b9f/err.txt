@@ -1,0 +1,25 @@
+=== #1 ===
+  File "C:\Users\Dell\AppData\Local\Temp\py-run-zd8bj6ln\main.py", line 5
+    if a+b=X:
+       ^^^
+SyntaxError: cannot assign to expression here. Maybe you meant '==' instead of '='?
+=== #2 ===
+  File "C:\Users\Dell\AppData\Local\Temp\py-run-f2sska_x\main.py", line 5
+    if a+b=X:
+       ^^^
+SyntaxError: cannot assign to expression here. Maybe you meant '==' instead of '='?
+=== #3 ===
+  File "C:\Users\Dell\AppData\Local\Temp\py-run-jjmfijrv\main.py", line 5
+    if a+b=X:
+       ^^^
+SyntaxError: cannot assign to expression here. Maybe you meant '==' instead of '='?
+=== #4 ===
+  File "C:\Users\Dell\AppData\Local\Temp\py-run-otglm1uc\main.py", line 5
+    if a+b=X:
+       ^^^
+SyntaxError: cannot assign to expression here. Maybe you meant '==' instead of '='?
+=== #5 ===
+  File "C:\Users\Dell\AppData\Local\Temp\py-run-lgfvjz4p\main.py", line 5
+    if a+b=X:
+       ^^^
+SyntaxError: cannot assign to expression here. Maybe you meant '==' instead of '='?

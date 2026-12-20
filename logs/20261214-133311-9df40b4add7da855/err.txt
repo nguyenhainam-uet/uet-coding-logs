@@ -1,0 +1,25 @@
+=== #1 ===
+  File "C:\Users\Dell\AppData\Local\Temp\py-run-h_sq9qj9\main.py", line 10
+    return -1
+    ^^^^^^^^^
+SyntaxError: 'return' outside function
+=== #2 ===
+  File "C:\Users\Dell\AppData\Local\Temp\py-run-a4kolyer\main.py", line 10
+    return -1
+    ^^^^^^^^^
+SyntaxError: 'return' outside function
+=== #3 ===
+  File "C:\Users\Dell\AppData\Local\Temp\py-run-onu4fsbq\main.py", line 10
+    return -1
+    ^^^^^^^^^
+SyntaxError: 'return' outside function
+=== #4 ===
+  File "C:\Users\Dell\AppData\Local\Temp\py-run-4d_frdf4\main.py", line 10
+    return -1
+    ^^^^^^^^^
+SyntaxError: 'return' outside function
+=== #5 ===
+  File "C:\Users\Dell\AppData\Local\Temp\py-run-qj2tpaj3\main.py", line 10
+    return -1
+    ^^^^^^^^^
+SyntaxError: 'return' outside function

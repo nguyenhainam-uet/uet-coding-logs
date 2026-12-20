@@ -1,0 +1,50 @@
+=== #1 ===
+  File "C:\Users\Dell\AppData\Local\Temp\py-run-een6afms\main.py", line 16
+    if arr[j]<arr[min]:
+    ^
+IndentationError: expected an indented block after 'for' statement on line 15
+=== #2 ===
+  File "C:\Users\Dell\AppData\Local\Temp\py-run-9qmuhhuy\main.py", line 16
+    if arr[j]<arr[min]:
+    ^
+IndentationError: expected an indented block after 'for' statement on line 15
+=== #3 ===
+  File "C:\Users\Dell\AppData\Local\Temp\py-run-r1srwckn\main.py", line 16
+    if arr[j]<arr[min]:
+    ^
+IndentationError: expected an indented block after 'for' statement on line 15
+=== #4 ===
+  File "C:\Users\Dell\AppData\Local\Temp\py-run-1bp2j_1d\main.py", line 16
+    if arr[j]<arr[min]:
+    ^
+IndentationError: expected an indented block after 'for' statement on line 15
+=== #5 ===
+  File "C:\Users\Dell\AppData\Local\Temp\py-run-cayqk4zj\main.py", line 16
+    if arr[j]<arr[min]:
+    ^
+IndentationError: expected an indented block after 'for' statement on line 15
+=== #6 ===
+  File "C:\Users\Dell\AppData\Local\Temp\py-run-73j5hqrc\main.py", line 16
+    if arr[j]<arr[min]:
+    ^
+IndentationError: expected an indented block after 'for' statement on line 15
+=== #7 ===
+  File "C:\Users\Dell\AppData\Local\Temp\py-run-v99xbd4p\main.py", line 16
+    if arr[j]<arr[min]:
+    ^
+IndentationError: expected an indented block after 'for' statement on line 15
+=== #8 ===
+  File "C:\Users\Dell\AppData\Local\Temp\py-run-jeh0awji\main.py", line 16
+    if arr[j]<arr[min]:
+    ^
+IndentationError: expected an indented block after 'for' statement on line 15
+=== #9 ===
+  File "C:\Users\Dell\AppData\Local\Temp\py-run-8h3u_z5l\main.py", line 16
+    if arr[j]<arr[min]:
+    ^
+IndentationError: expected an indented block after 'for' statement on line 15
+=== #10 ===
+  File "C:\Users\Dell\AppData\Local\Temp\py-run-guq0gorb\main.py", line 16
+    if arr[j]<arr[min]:
+    ^
+IndentationError: expected an indented block after 'for' statement on line 15

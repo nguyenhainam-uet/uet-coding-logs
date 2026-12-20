@@ -1,0 +1,30 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\Dell\AppData\Local\Temp\py-run-etq8oac8\main.py", line 6, in <module>
+    nums.append(int(x))
+                ^^^^^^
+ValueError: invalid literal for int() with base 10: '18]'
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\Dell\AppData\Local\Temp\py-run-wcrf6lnb\main.py", line 6, in <module>
+    nums.append(int(x))
+                ^^^^^^
+ValueError: invalid literal for int() with base 10: '3]'
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\Dell\AppData\Local\Temp\py-run-ozuzd302\main.py", line 6, in <module>
+    nums.append(int(x))
+                ^^^^^^
+ValueError: invalid literal for int() with base 10: '7]'
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\Dell\AppData\Local\Temp\py-run-bqrr0uyt\main.py", line 6, in <module>
+    nums.append(int(x))
+                ^^^^^^
+ValueError: invalid literal for int() with base 10: '7]'
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\Dell\AppData\Local\Temp\py-run-wprk5nbp\main.py", line 6, in <module>
+    nums.append(int(x))
+                ^^^^^^
+ValueError: invalid literal for int() with base 10: '7]'
