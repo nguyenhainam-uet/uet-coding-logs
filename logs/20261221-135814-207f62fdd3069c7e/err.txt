@@ -1,0 +1,80 @@
+=== #1 ===
+  File "C:\Users\Dell\AppData\Local\Temp\py-run-4fdwa_6v\main.py", line 10
+    else S>n:
+         ^
+SyntaxError: expected ':'
+=== #2 ===
+  File "C:\Users\Dell\AppData\Local\Temp\py-run-9dot0f_u\main.py", line 10
+    else S>n:
+         ^
+SyntaxError: expected ':'
+=== #3 ===
+  File "C:\Users\Dell\AppData\Local\Temp\py-run-60ewz46s\main.py", line 10
+    else S>n:
+         ^
+SyntaxError: expected ':'
+=== #4 ===
+  File "C:\Users\Dell\AppData\Local\Temp\py-run-1s_kkthf\main.py", line 10
+    else S>n:
+         ^
+SyntaxError: expected ':'
+=== #5 ===
+  File "C:\Users\Dell\AppData\Local\Temp\py-run-kufe45a0\main.py", line 10
+    else S>n:
+         ^
+SyntaxError: expected ':'
+=== #6 ===
+  File "C:\Users\Dell\AppData\Local\Temp\py-run-6hld6gqm\main.py", line 10
+    else S>n:
+         ^
+SyntaxError: expected ':'
+=== #7 ===
+  File "C:\Users\Dell\AppData\Local\Temp\py-run-dp56shhi\main.py", line 10
+    else S>n:
+         ^
+SyntaxError: expected ':'
+=== #8 ===
+  File "C:\Users\Dell\AppData\Local\Temp\py-run-vu1tbqeg\main.py", line 10
+    else S>n:
+         ^
+SyntaxError: expected ':'
+=== #9 ===
+  File "C:\Users\Dell\AppData\Local\Temp\py-run-v5dyj4_k\main.py", line 10
+    else S>n:
+         ^
+SyntaxError: expected ':'
+=== #10 ===
+  File "C:\Users\Dell\AppData\Local\Temp\py-run-8mqw8chk\main.py", line 10
+    else S>n:
+         ^
+SyntaxError: expected ':'
+=== #11 ===
+  File "C:\Users\Dell\AppData\Local\Temp\py-run-gumhtygo\main.py", line 10
+    else S>n:
+         ^
+SyntaxError: expected ':'
+=== #12 ===
+  File "C:\Users\Dell\AppData\Local\Temp\py-run-57ky_7wh\main.py", line 10
+    else S>n:
+         ^
+SyntaxError: expected ':'
+=== #13 ===
+  File "C:\Users\Dell\AppData\Local\Temp\py-run-upu96c2e\main.py", line 10
+    else S>n:
+         ^
+SyntaxError: expected ':'
+=== #14 ===
+  File "C:\Users\Dell\AppData\Local\Temp\py-run-kf3nli58\main.py", line 10
+    else S>n:
+         ^
+SyntaxError: expected ':'
+=== #15 ===
+  File "C:\Users\Dell\AppData\Local\Temp\py-run-iy_8cwj2\main.py", line 10
+    else S>n:
+         ^
+SyntaxError: expected ':'
+=== #16 ===
+  File "C:\Users\Dell\AppData\Local\Temp\py-run-_miv5pgh\main.py", line 10
+    else S>n:
+         ^
+SyntaxError: expected ':'

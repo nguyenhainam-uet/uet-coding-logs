@@ -1,0 +1,120 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\Dell\AppData\Local\Temp\py-run-gwznfmc8\main.py", line 3, in <module>
+    a=day[0]
+      ~~~^^^
+IndexError: list index out of range
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\Dell\AppData\Local\Temp\py-run-hpi5js12\main.py", line 3, in <module>
+    a=day[0]
+      ~~~^^^
+IndexError: list index out of range
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\Dell\AppData\Local\Temp\py-run-t_i3qo4e\main.py", line 3, in <module>
+    a=day[0]
+      ~~~^^^
+IndexError: list index out of range
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\Dell\AppData\Local\Temp\py-run-ic4111sv\main.py", line 3, in <module>
+    a=day[0]
+      ~~~^^^
+IndexError: list index out of range
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\Dell\AppData\Local\Temp\py-run-cne7j0mp\main.py", line 3, in <module>
+    a=day[0]
+      ~~~^^^
+IndexError: list index out of range
+=== #6 ===
+Traceback (most recent call last):
+  File "C:\Users\Dell\AppData\Local\Temp\py-run-zlcxkvin\main.py", line 3, in <module>
+    a=day[0]
+      ~~~^^^
+IndexError: list index out of range
+=== #7 ===
+Traceback (most recent call last):
+  File "C:\Users\Dell\AppData\Local\Temp\py-run-76h4t80w\main.py", line 3, in <module>
+    a=day[0]
+      ~~~^^^
+IndexError: list index out of range
+=== #8 ===
+Traceback (most recent call last):
+  File "C:\Users\Dell\AppData\Local\Temp\py-run-x3ecd7iq\main.py", line 3, in <module>
+    a=day[0]
+      ~~~^^^
+IndexError: list index out of range
+=== #9 ===
+Traceback (most recent call last):
+  File "C:\Users\Dell\AppData\Local\Temp\py-run-t64sgxob\main.py", line 3, in <module>
+    a=day[0]
+      ~~~^^^
+IndexError: list index out of range
+=== #10 ===
+Traceback (most recent call last):
+  File "C:\Users\Dell\AppData\Local\Temp\py-run-4ggcvmtx\main.py", line 3, in <module>
+    a=day[0]
+      ~~~^^^
+IndexError: list index out of range
+=== #11 ===
+Traceback (most recent call last):
+  File "C:\Users\Dell\AppData\Local\Temp\py-run-sm6ggh98\main.py", line 3, in <module>
+    a=day[0]
+      ~~~^^^
+IndexError: list index out of range
+=== #12 ===
+Traceback (most recent call last):
+  File "C:\Users\Dell\AppData\Local\Temp\py-run-n6gwmebf\main.py", line 3, in <module>
+    a=day[0]
+      ~~~^^^
+IndexError: list index out of range
+=== #13 ===
+Traceback (most recent call last):
+  File "C:\Users\Dell\AppData\Local\Temp\py-run-1_w5fra1\main.py", line 3, in <module>
+    a=day[0]
+      ~~~^^^
+IndexError: list index out of range
+=== #14 ===
+Traceback (most recent call last):
+  File "C:\Users\Dell\AppData\Local\Temp\py-run-v0t8a9w5\main.py", line 3, in <module>
+    a=day[0]
+      ~~~^^^
+IndexError: list index out of range
+=== #15 ===
+Traceback (most recent call last):
+  File "C:\Users\Dell\AppData\Local\Temp\py-run-rga6cyn5\main.py", line 3, in <module>
+    a=day[0]
+      ~~~^^^
+IndexError: list index out of range
+=== #16 ===
+Traceback (most recent call last):
+  File "C:\Users\Dell\AppData\Local\Temp\py-run-zs2ie_ag\main.py", line 3, in <module>
+    a=day[0]
+      ~~~^^^
+IndexError: list index out of range
+=== #17 ===
+Traceback (most recent call last):
+  File "C:\Users\Dell\AppData\Local\Temp\py-run-qr3ar1fh\main.py", line 3, in <module>
+    a=day[0]
+      ~~~^^^
+IndexError: list index out of range
+=== #18 ===
+Traceback (most recent call last):
+  File "C:\Users\Dell\AppData\Local\Temp\py-run-gfg10l31\main.py", line 3, in <module>
+    a=day[0]
+      ~~~^^^
+IndexError: list index out of range
+=== #19 ===
+Traceback (most recent call last):
+  File "C:\Users\Dell\AppData\Local\Temp\py-run-amzbnpuc\main.py", line 3, in <module>
+    a=day[0]
+      ~~~^^^
+IndexError: list index out of range
+=== #20 ===
+Traceback (most recent call last):
+  File "C:\Users\Dell\AppData\Local\Temp\py-run-p5hatq8q\main.py", line 3, in <module>
+    a=day[0]
+      ~~~^^^
+IndexError: list index out of range

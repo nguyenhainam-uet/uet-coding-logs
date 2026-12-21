@@ -1,0 +1,48 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\Dell\AppData\Local\Temp\py-run-q2cz9kpk\main.py", line 6, in <module>
+    if S==n:
+       ^
+NameError: name 'S' is not defined
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\Dell\AppData\Local\Temp\py-run-kyxvv80r\main.py", line 6, in <module>
+    if S==n:
+       ^
+NameError: name 'S' is not defined
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\Dell\AppData\Local\Temp\py-run-pxt81qk_\main.py", line 6, in <module>
+    if S==n:
+       ^
+NameError: name 'S' is not defined
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\Dell\AppData\Local\Temp\py-run-yz4apbck\main.py", line 6, in <module>
+    if S==n:
+       ^
+NameError: name 'S' is not defined
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\Dell\AppData\Local\Temp\py-run-y38qxm83\main.py", line 6, in <module>
+    if S==n:
+       ^
+NameError: name 'S' is not defined
+=== #6 ===
+Traceback (most recent call last):
+  File "C:\Users\Dell\AppData\Local\Temp\py-run-pdkkqujb\main.py", line 6, in <module>
+    if S==n:
+       ^
+NameError: name 'S' is not defined
+=== #7 ===
+Traceback (most recent call last):
+  File "C:\Users\Dell\AppData\Local\Temp\py-run-mlkst4_z\main.py", line 6, in <module>
+    if S==n:
+       ^
+NameError: name 'S' is not defined
+=== #8 ===
+Traceback (most recent call last):
+  File "C:\Users\Dell\AppData\Local\Temp\py-run-7om967zh\main.py", line 6, in <module>
+    if S==n:
+       ^
+NameError: name 'S' is not defined

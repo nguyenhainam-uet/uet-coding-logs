@@ -1,0 +1,42 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\Dell\AppData\Local\Temp\py-run-2937rv_n\main.py", line 9, in <module>
+    if x<A:
+       ^
+NameError: name 'x' is not defined
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\Dell\AppData\Local\Temp\py-run-18vpz024\main.py", line 9, in <module>
+    if x<A:
+       ^
+NameError: name 'x' is not defined
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\Dell\AppData\Local\Temp\py-run-mhvt8ywc\main.py", line 9, in <module>
+    if x<A:
+       ^
+NameError: name 'x' is not defined
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\Dell\AppData\Local\Temp\py-run-2iahwsos\main.py", line 9, in <module>
+    if x<A:
+       ^
+NameError: name 'x' is not defined
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\Dell\AppData\Local\Temp\py-run-rs8fz1hq\main.py", line 9, in <module>
+    if x<A:
+       ^
+NameError: name 'x' is not defined
+=== #6 ===
+Traceback (most recent call last):
+  File "C:\Users\Dell\AppData\Local\Temp\py-run-p1lurlpk\main.py", line 9, in <module>
+    if x<A:
+       ^
+NameError: name 'x' is not defined
+=== #7 ===
+Traceback (most recent call last):
+  File "C:\Users\Dell\AppData\Local\Temp\py-run-vkhxdc_5\main.py", line 9, in <module>
+    if x<A:
+       ^
+NameError: name 'x' is not defined

@@ -1,0 +1,60 @@
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\Dell\AppData\Local\Temp\py-run-se7we_on\main.py", line 9, in <module>
+    print(f"{x:.2f}")
+             ^
+NameError: name 'x' is not defined
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\Dell\AppData\Local\Temp\py-run-l6ydef_4\main.py", line 9, in <module>
+    print(f"{x:.2f}")
+             ^
+NameError: name 'x' is not defined
+=== #7 ===
+Traceback (most recent call last):
+  File "C:\Users\Dell\AppData\Local\Temp\py-run-1v3i54uf\main.py", line 9, in <module>
+    print(f"{x:.2f}")
+             ^
+NameError: name 'x' is not defined
+=== #8 ===
+Traceback (most recent call last):
+  File "C:\Users\Dell\AppData\Local\Temp\py-run-dhariuxl\main.py", line 9, in <module>
+    print(f"{x:.2f}")
+             ^
+NameError: name 'x' is not defined
+=== #12 ===
+Traceback (most recent call last):
+  File "C:\Users\Dell\AppData\Local\Temp\py-run-5bps_9g7\main.py", line 9, in <module>
+    print(f"{x:.2f}")
+             ^
+NameError: name 'x' is not defined
+=== #13 ===
+Traceback (most recent call last):
+  File "C:\Users\Dell\AppData\Local\Temp\py-run-88pm05c3\main.py", line 9, in <module>
+    print(f"{x:.2f}")
+             ^
+NameError: name 'x' is not defined
+=== #17 ===
+Traceback (most recent call last):
+  File "C:\Users\Dell\AppData\Local\Temp\py-run-ba6e3m_5\main.py", line 9, in <module>
+    print(f"{x:.2f}")
+             ^
+NameError: name 'x' is not defined
+=== #18 ===
+Traceback (most recent call last):
+  File "C:\Users\Dell\AppData\Local\Temp\py-run-g5xrt2ja\main.py", line 9, in <module>
+    print(f"{x:.2f}")
+             ^
+NameError: name 'x' is not defined
+=== #22 ===
+Traceback (most recent call last):
+  File "C:\Users\Dell\AppData\Local\Temp\py-run-8iys68sd\main.py", line 9, in <module>
+    print(f"{x:.2f}")
+             ^
+NameError: name 'x' is not defined
+=== #23 ===
+Traceback (most recent call last):
+  File "C:\Users\Dell\AppData\Local\Temp\py-run-yz323av4\main.py", line 9, in <module>
+    print(f"{x:.2f}")
+             ^
+NameError: name 'x' is not defined

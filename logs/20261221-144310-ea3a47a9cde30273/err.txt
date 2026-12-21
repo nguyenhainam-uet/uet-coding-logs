@@ -1,0 +1,40 @@
+=== #1 ===
+  File "C:\Users\Dell\AppData\Local\Temp\py-run-qng8dptv\main.py", line 5
+    if n=<0:
+        ^
+SyntaxError: invalid syntax
+=== #2 ===
+  File "C:\Users\Dell\AppData\Local\Temp\py-run-qwfnpbl2\main.py", line 5
+    if n=<0:
+        ^
+SyntaxError: invalid syntax
+=== #3 ===
+  File "C:\Users\Dell\AppData\Local\Temp\py-run-yh0hv5j0\main.py", line 5
+    if n=<0:
+        ^
+SyntaxError: invalid syntax
+=== #4 ===
+  File "C:\Users\Dell\AppData\Local\Temp\py-run-u3itr4rv\main.py", line 5
+    if n=<0:
+        ^
+SyntaxError: invalid syntax
+=== #5 ===
+  File "C:\Users\Dell\AppData\Local\Temp\py-run-6a7zee3n\main.py", line 5
+    if n=<0:
+        ^
+SyntaxError: invalid syntax
+=== #6 ===
+  File "C:\Users\Dell\AppData\Local\Temp\py-run-f261ws18\main.py", line 5
+    if n=<0:
+        ^
+SyntaxError: invalid syntax
+=== #7 ===
+  File "C:\Users\Dell\AppData\Local\Temp\py-run-3vtgyl92\main.py", line 5
+    if n=<0:
+        ^
+SyntaxError: invalid syntax
+=== #8 ===
+  File "C:\Users\Dell\AppData\Local\Temp\py-run-h0lbft1s\main.py", line 5
+    if n=<0:
+        ^
+SyntaxError: invalid syntax

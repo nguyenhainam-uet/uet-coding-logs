@@ -1,0 +1,35 @@
+=== #1 ===
+  File "C:\Users\Dell\AppData\Local\Temp\py-run-ogefhdhn\main.py", line 13
+    print(x, vi_tri)
+    ^
+IndentationError: expected an indented block after 'if' statement on line 12
+=== #2 ===
+  File "C:\Users\Dell\AppData\Local\Temp\py-run-li83b02b\main.py", line 13
+    print(x, vi_tri)
+    ^
+IndentationError: expected an indented block after 'if' statement on line 12
+=== #3 ===
+  File "C:\Users\Dell\AppData\Local\Temp\py-run-3u20pc8y\main.py", line 13
+    print(x, vi_tri)
+    ^
+IndentationError: expected an indented block after 'if' statement on line 12
+=== #4 ===
+  File "C:\Users\Dell\AppData\Local\Temp\py-run-kanaijqe\main.py", line 13
+    print(x, vi_tri)
+    ^
+IndentationError: expected an indented block after 'if' statement on line 12
+=== #5 ===
+  File "C:\Users\Dell\AppData\Local\Temp\py-run-_0ed18ou\main.py", line 13
+    print(x, vi_tri)
+    ^
+IndentationError: expected an indented block after 'if' statement on line 12
+=== #6 ===
+  File "C:\Users\Dell\AppData\Local\Temp\py-run-iocvvkf0\main.py", line 13
+    print(x, vi_tri)
+    ^
+IndentationError: expected an indented block after 'if' statement on line 12
+=== #7 ===
+  File "C:\Users\Dell\AppData\Local\Temp\py-run-b0cy1dqi\main.py", line 13
+    print(x, vi_tri)
+    ^
+IndentationError: expected an indented block after 'if' statement on line 12
